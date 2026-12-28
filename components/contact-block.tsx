@@ -12,6 +12,7 @@ import {
   AccordionItem,
   AccordionTrigger,
 } from "@/components/ui/accordion";
+import { WhatsAppIcon } from "@/components/whatsapp-icon";
 
 export function ContactForm() {
   const [sent, setSent] = useState(false);
@@ -83,7 +84,10 @@ export function ContactForm() {
           placeholder="Size, quantity, and the day it has to be up."
         />
       </div>
-      <Button type="submit">Send on WhatsApp</Button>
+      <Button type="submit">
+        <WhatsAppIcon />
+        Send on WhatsApp
+      </Button>
       <p className="font-serif text-sm leading-relaxed text-muted">
         This opens WhatsApp with your note. Nothing is stored on a server.
       </p>
@@ -99,8 +103,9 @@ export function ContactForm() {
           href={fallback}
           target="_blank"
           rel="noopener noreferrer"
-          className="inline-block font-mono text-[11px] uppercase tracking-[0.16em] text-espresso"
+          className="inline-flex items-center gap-2 font-mono text-xs uppercase tracking-[0.16em] text-espresso"
         >
+          <WhatsAppIcon />
           Open WhatsApp →
         </a>
       ) : null}
@@ -112,18 +117,18 @@ export function PhoneStack() {
   return (
     <div>
       <a href={`tel:${phones.desk.tel}`} className="block">
-        <span className="font-mono text-[10px] uppercase tracking-[0.18em] text-muted">
+        <span className="font-mono text-xs uppercase tracking-[0.18em] text-muted">
           {phones.desk.label}
         </span>
-        <span className="mt-2 block font-sans text-[clamp(2rem,4vw,3.4rem)] font-medium leading-none tracking-tight">
+        <span className="mt-2 block font-sans text-[clamp(2rem,4vw,3.4rem)] font-semibold leading-none tracking-tight">
           {phones.desk.display}
         </span>
       </a>
       <a href={`tel:${phones.ceo.tel}`} className="mt-8 block">
-        <span className="font-mono text-[10px] uppercase tracking-[0.18em] text-muted">
+        <span className="font-mono text-xs uppercase tracking-[0.18em] text-muted">
           {phones.ceo.label}
         </span>
-        <span className="mt-2 block font-sans text-[clamp(2rem,4vw,3.4rem)] font-medium leading-none tracking-tight">
+        <span className="mt-2 block font-sans text-[clamp(2rem,4vw,3.4rem)] font-semibold leading-none tracking-tight">
           {phones.ceo.display}
         </span>
       </a>

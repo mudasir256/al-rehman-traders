@@ -1,28 +1,22 @@
 import type { Metadata, Viewport } from "next";
-import { Bricolage_Grotesque, IBM_Plex_Mono, Newsreader } from "next/font/google";
+import { Archivo, Inter } from "next/font/google";
 import { SiteHeader } from "@/components/site-header";
 import { SiteFooter } from "@/components/site-footer";
 import { SmoothScroll } from "@/components/smooth-scroll";
+import { QuoteProvider } from "@/components/quote";
+import { WhatsAppFloat } from "@/components/whatsapp";
 import { businessJsonLd } from "@/lib/site";
 import "./globals.css";
 
-const sans = Bricolage_Grotesque({
+const display = Archivo({
   subsets: ["latin"],
-  variable: "--font-bricolage",
+  variable: "--font-archivo",
   display: "swap",
 });
 
-const serif = Newsreader({
+const body = Inter({
   subsets: ["latin"],
-  style: ["normal", "italic"],
-  variable: "--font-newsreader",
-  display: "swap",
-});
-
-const mono = IBM_Plex_Mono({
-  subsets: ["latin"],
-  weight: ["400", "500"],
-  variable: "--font-plex",
+  variable: "--font-inter",
   display: "swap",
 });
 
@@ -43,22 +37,24 @@ export const metadata: Metadata = {
 };
 
 export const viewport: Viewport = {
-  themeColor: "#f6f1e8",
+  themeColor: "#0d0c0b",
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
     <html
       lang="en"
-      className={`${sans.variable} ${serif.variable} ${mono.variable} h-full antialiased`}
+      className={`${display.variable} ${body.variable} h-full antialiased`}
     >
       <body className="min-h-full bg-paper text-ink">
         <SmoothScroll>
-          <SiteHeader />
-          {children}
-          <SiteFooter />
+          <QuoteProvider>
+            <SiteHeader />
+            {children}
+            <SiteFooter />
+            <WhatsAppFloat />
+          </QuoteProvider>
         </SmoothScroll>
-        <div className="grain" aria-hidden />
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(businessJsonLd) }}

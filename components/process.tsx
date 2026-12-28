@@ -85,21 +85,21 @@ export function Process({
         <div className="relative mb-10 aspect-[4/3] overflow-hidden rounded-lg">
           <Image
             src="/photos/proof.jpg"
-            alt="Hands reviewing a printed proof on the bench"
+            alt="A print loupe on a CMYK colour proof"
             fill
             sizes="100vw"
             className="object-cover"
           />
         </div>
         {intro ? (
-          <SectionIntro index={sequenced ? "02" : ""} label="Process" title="How a job moves." tone="paper">
+          <SectionIntro index={sequenced ? "03" : ""} label="Process" title="How a job moves." tone="paper">
             Four steps. You see a proof before we spend the material.
           </SectionIntro>
         ) : null}
         <ol>
           {processSteps.map((item) => (
             <li key={item.index} className="border-t border-white/15 py-6">
-              <p className="font-mono text-[11px] tracking-[0.16em] text-clay">{item.index}</p>
+              <p className="font-mono text-xs tracking-[0.16em] text-clay">{item.index}</p>
               <h3 className="mt-2 font-sans text-3xl tracking-tight">{item.title}</h3>
               <p className="mt-3 max-w-xl font-serif text-lg leading-relaxed text-paper/75">
                 {item.body}
@@ -122,10 +122,10 @@ export function Process({
           <div className="relative wrap flex flex-1 flex-col justify-center py-24">
             <div className="grid items-center gap-10 lg:grid-cols-12">
               <div className="lg:col-span-4">
-                <p className="font-mono text-[11px] uppercase tracking-[0.2em] text-clay">
-                  {sequenced ? "02 — Process" : "Process"}
+                <p className="font-mono text-xs uppercase tracking-[0.2em] text-clay">
+                  Process
                 </p>
-                <p className="mt-6 font-sans text-[clamp(4.5rem,8vw,7.5rem)] font-medium leading-none tracking-[-0.05em] text-clay">
+                <p className="mt-6 font-sans text-[clamp(4.5rem,8vw,7.5rem)] font-semibold leading-none tracking-[-0.05em] text-clay">
                   {processSteps[step].index}
                 </p>
                 <p className="mt-6 max-w-[22ch] font-serif text-lg leading-relaxed text-paper/70">
@@ -146,7 +146,7 @@ export function Process({
                       <div className="grid grid-cols-[3rem_1fr] gap-4">
                         <span
                           className={cn(
-                            "pt-1 font-mono text-[11px]",
+                            "pt-1 font-mono text-xs",
                             index === step ? "text-clay" : "text-paper/50",
                           )}
                         >

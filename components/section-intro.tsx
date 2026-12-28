@@ -17,17 +17,19 @@ export function SectionIntro({
   return (
     <div className="mb-12 grid gap-6 md:mb-16 lg:grid-cols-12">
       <p
+        data-index={index || undefined}
         className={cn(
-          "font-mono text-[11px] uppercase tracking-[0.2em] lg:col-span-3",
-          tone === "paper" ? "text-clay" : "text-muted",
+          "flex items-center gap-3 self-start font-mono text-[12px] font-semibold uppercase tracking-[0.18em] lg:col-span-3 lg:pt-3",
+          tone === "paper" ? "text-clay" : "text-clay-deep",
         )}
       >
-        {index ? `${index} — ${label}` : label}
+        <span aria-hidden className="h-px w-8 bg-current" />
+        {label}
       </p>
       <div className="lg:col-span-8">
         <h2
           className={cn(
-            "max-w-[16ch] font-sans text-[clamp(2.2rem,4vw,3.6rem)] font-medium leading-[0.95] tracking-[-0.035em]",
+            "max-w-[16ch] font-sans text-[clamp(2.2rem,4vw,3.6rem)] font-semibold leading-[1] tracking-[-0.03em]",
             tone === "paper" ? "text-paper" : "text-ink",
           )}
         >

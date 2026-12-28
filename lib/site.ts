@@ -6,7 +6,7 @@ export const phones = {
     wa: "923253500097",
   },
   ceo: {
-    label: "CEO",
+    label: "CEO · Abdul Rehman",
     display: "0300-4466125",
     tel: "+923004466125",
     wa: "923004466125",
@@ -38,7 +38,7 @@ export const services: Service[] = [
     name: "Flex",
     short: "Vinyl and mesh banners",
     image: "/photos/flex.jpg",
-    alt: "A large vinyl banner on a warm plaster wall",
+    alt: "A printed vinyl banner hanging on a white wall",
     summary:
       "Frontlit, backlit, and mesh banners for gates, walls, and roadside frames. In Lahore this is the panaflex job: an opening, an offer, a direction, printed to the size of the actual wall.",
     uses: ["Shop openings", "Roadside offers", "Event backdrops"],
@@ -50,7 +50,7 @@ export const services: Service[] = [
     name: "Back Light Boards",
     short: "Panels that work after dark",
     image: "/photos/backlight.jpg",
-    alt: "An illuminated lightbox glowing on a brick shopfront at dusk",
+    alt: "Illuminated shop letters glowing on a building at night",
     summary:
       "Light boxes and illuminated fascias that stay readable once the sun is gone. For clinics, showrooms, pharmacies, and any board that has to work a night shift.",
     uses: ["Clinic fascias", "Showroom boxes", "Night-facing shops"],
@@ -62,7 +62,7 @@ export const services: Service[] = [
     name: "3D Board",
     short: "Letters with depth",
     image: "/photos/letters.jpg",
-    alt: "Raised acrylic letters on a dark wood wall",
+    alt: "Raised 3D letters spelling STUDIO on a slatted wood wall",
     summary:
       "Raised letters and dimensional boards. The name has thickness, so it reads before a person is close enough for the small type.",
     uses: ["Building names", "Reception walls", "Shop fascias"],
@@ -74,7 +74,7 @@ export const services: Service[] = [
     name: "Neon Sign",
     short: "LED neon, bent to a drawing",
     image: "/photos/neon.jpg",
-    alt: "A warm LED neon curve in a wood-panelled room",
+    alt: "A pink LED neon sign reading hello",
     summary:
       "Custom LED neon for cafés, counters, and brand walls. Warm or cool, indoor, cut to the shape you actually want — not a stock word from a catalogue.",
     uses: ["Café walls", "Counter signs", "Brand marks"],
@@ -86,7 +86,7 @@ export const services: Service[] = [
     name: "Screen Printing",
     short: "Ink through a screen",
     image: "/photos/screen.jpg",
-    alt: "Hands pulling terracotta ink across a screen printing press",
+    alt: "A printer pulling ink across a screen with a squeegee",
     summary:
       "Ink pushed through a screen onto shirts and flat stock. The right press when a flat colour has to stay solid across a run, instead of pretending to be a photograph.",
     uses: ["Staff shirts", "Tote bags", "Flat-colour runs"],
@@ -98,7 +98,7 @@ export const services: Service[] = [
     name: "Offset Printing",
     short: "Cards, flyers, brochures",
     image: "/photos/offset.jpg",
-    alt: "Stacks of printed cards on a linen table",
+    alt: "Paper running through an offset printing press",
     summary:
       "Visiting cards, flyers, brochures, forms, and packaging once the quantity is real. Cleaner type and truer colour than a desktop print, at a cost that makes sense for a run.",
     uses: ["Visiting cards", "Flyers and brochures", "Forms and packaging"],
@@ -110,7 +110,7 @@ export const services: Service[] = [
     name: "T-Shirts",
     short: "Uniforms and event shirts",
     image: "/photos/shirts.jpg",
-    alt: "Folded printed t-shirts on a wooden table",
+    alt: "Folded t-shirts in white, navy and red on a wooden floor",
     summary:
       "Staff shirts, event tees, and small uniform runs. Screen or digital, sized properly, printed so the mark survives a wash.",
     uses: ["Staff uniforms", "Event tees", "Team shirts"],
@@ -122,7 +122,7 @@ export const services: Service[] = [
     name: "Party Flags",
     short: "Feather, teardrop, bunting",
     image: "/photos/flags.jpg",
-    alt: "Cream and terracotta feather flags outside a shop",
+    alt: "Tall printed flags on poles against the sky",
     summary:
       "Feather flags, teardrops, and bunting for openings and outdoor sales. They move in the wind, so the artwork has to stay simple enough to read while it does.",
     uses: ["Openings", "Roadside sales", "Event lines"],
@@ -134,7 +134,7 @@ export const services: Service[] = [
     name: "Election Publicity",
     short: "Campaign print, on a date",
     image: "/photos/campaign.jpg",
-    alt: "Rolls of banner material and stacks of print on a workshop table",
+    alt: "A large-format printer printing a long banner",
     summary:
       "Panaflex, flags, banners, and handbills on a campaign clock. Volume, an area, and a date that will not move. The artwork stays bold enough for a moving car.",
     uses: ["Panaflex banners", "Constituency flags", "Handbills"],
@@ -146,7 +146,7 @@ export const services: Service[] = [
     name: "Branded Goods",
     short: "Things people keep",
     image: "/photos/goods.jpg",
-    alt: "A mug, notebook, cap, and pen arranged on linen",
+    alt: "Mugs printed for local businesses on the Al-Rehman Traders shelf",
     summary:
       "Mugs, bottles, caps, diaries, notebooks, pens, keychains, bags, and stickers. Bring a sketch, a logo, or a sentence. The workshop turns it into the object people actually keep.",
     uses: ["Corporate gifts", "Event kits", "A drawing you already have"],
@@ -218,7 +218,7 @@ export const catalogue = [
     title: "Shopfronts",
     kicker: "Light and letters",
     image: "/photos/backlight.jpg",
-    alt: "A glowing shopfront lightbox at dusk",
+    alt: "Illuminated shop letters glowing on a building at night",
     body: "Backlight, 3D letters, neon, and flex on the facade. Built to be read at a glance, in sun and after dark.",
     points: ["Back light boards", "3D letters", "Neon", "Flex fascias"],
   },
@@ -226,7 +226,7 @@ export const catalogue = [
     title: "Campaigns",
     kicker: "A date that will not move",
     image: "/photos/campaign.jpg",
-    alt: "Campaign print laid out on a wooden workshop table",
+    alt: "A large-format printer printing a long banner",
     body: "Election publicity, party flags, sale banners, opening week. A quantity and a deadline, run as one job.",
     points: ["Panaflex", "Flags", "Handbills"],
   },
@@ -234,7 +234,7 @@ export const catalogue = [
     title: "Apparel",
     kicker: "Ink on fabric",
     image: "/photos/shirts.jpg",
-    alt: "Screen-printed shirts folded on a work table",
+    alt: "Folded t-shirts in white, navy and red",
     body: "Screen-printed shirts for staff and events. Caps and totes when the job is cloth, not a wall.",
     points: ["T-shirts", "Caps", "Totes"],
   },
@@ -242,7 +242,7 @@ export const catalogue = [
     title: "Paper and giveaways",
     kicker: "The things people keep",
     image: "/photos/offset.jpg",
-    alt: "Printed cards and paper stacks in warm window light",
+    alt: "Paper running through an offset printing press",
     body: "Offset cards, flyers, and brochures. Mugs, bottles, diaries, pens, and keychains that leave with your name on them.",
     points: ["Offset print", "Diaries and notebooks", "Mugs, bottles, pens"],
   },
@@ -338,7 +338,7 @@ export const customGoods: CustomGood[] = [
     name: "Light boards",
     line: "An illuminated fascia for a clinic, shop, or showroom.",
     image: "/photos/backlight.jpg",
-    alt: "An illuminated lightbox on a shopfront at dusk",
+    alt: "Illuminated shop letters glowing on a building at night",
     span: "col-span-2 md:col-span-12",
     ratio: "aspect-[4/3] md:aspect-[21/9]",
   },
@@ -346,7 +346,7 @@ export const customGoods: CustomGood[] = [
     name: "Flags",
     line: "Feather flags for an opening or a roadside sale.",
     image: "/photos/flags.jpg",
-    alt: "Cream and terracotta feather flags outside a shop",
+    alt: "Tall printed flags on poles against the sky",
     span: "col-span-1 md:col-span-4",
     ratio: "aspect-[3/4]",
     featured: true,
@@ -403,7 +403,7 @@ export const customGoods: CustomGood[] = [
     name: "3D letters",
     line: "A name with thickness, for a wall or a fascia.",
     image: "/photos/letters.jpg",
-    alt: "Raised letters mounted on a dark wood wall",
+    alt: "Raised 3D letters on a slatted wood wall",
     span: "col-span-1 md:col-span-8",
     ratio: "aspect-[4/3]",
   },
@@ -411,7 +411,7 @@ export const customGoods: CustomGood[] = [
     name: "Staff shirts",
     line: "A run of tees, sized and printed to survive a wash.",
     image: "/photos/shirts.jpg",
-    alt: "Folded printed t-shirts on a wooden table",
+    alt: "Folded t-shirts in white, navy and red on a wooden floor",
     span: "col-span-2 sm:col-span-1 md:col-span-5",
     ratio: "aspect-[4/3]",
   },
@@ -419,7 +419,7 @@ export const customGoods: CustomGood[] = [
     name: "Print runs",
     line: "Cards, flyers, and brochures once the quantity is real.",
     image: "/photos/offset.jpg",
-    alt: "Stacks of printed cards in warm window light",
+    alt: "Paper running through an offset printing press",
     span: "col-span-2 sm:col-span-1 md:col-span-7",
     ratio: "aspect-[4/3]",
   },
@@ -427,7 +427,7 @@ export const customGoods: CustomGood[] = [
     name: "Campaign print",
     line: "Banners and handbills when the date will not move.",
     image: "/photos/campaign.jpg",
-    alt: "Rolls of banner material and stacks of print on a workshop table",
+    alt: "A large-format printer printing a long banner",
     span: "col-span-2 md:col-span-7",
     ratio: "aspect-[16/10]",
   },
@@ -435,7 +435,7 @@ export const customGoods: CustomGood[] = [
     name: "Screen print",
     line: "Flat colour pushed through a screen onto cloth.",
     image: "/photos/screen.jpg",
-    alt: "Ink being pulled across a screen printing press",
+    alt: "A printer pulling ink across a screen with a squeegee",
     span: "col-span-2 md:col-span-5",
     ratio: "aspect-[4/3]",
   },
@@ -443,10 +443,19 @@ export const customGoods: CustomGood[] = [
 
 export const nav = [
   { href: "/services", label: "Services" },
+  { href: "/rates", label: "Rates" },
+  { href: "/shop", label: "Shop" },
+  { href: "/packages", label: "Packages" },
   { href: "/goods", label: "Goods" },
+  { href: "/about", label: "About" },
+  { href: "/contact", label: "Contact" },
+];
+
+export const footerNav = [
+  ...nav.slice(0, 6),
   { href: "/process", label: "Process" },
   { href: "/branches", label: "Branches" },
-  { href: "/contact", label: "Contact" },
+  nav[6],
 ];
 
 export const businessJsonLd = {
@@ -456,6 +465,7 @@ export const businessJsonLd = {
   description:
     "Printing and advertisement in Lahore: flex, backlight boards, 3D signage, neon, screen printing, offset, flags, branded goods, and custom pieces made from a sketch or a logo.",
   telephone: phones.desk.tel,
+  founder: { "@type": "Person", name: "Abdul Rehman", jobTitle: "CEO" },
   areaServed: "Lahore",
   address: {
     "@type": "PostalAddress",

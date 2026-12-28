@@ -3,6 +3,7 @@ import Link from "next/link";
 import { customGoods, whatsappLink } from "@/lib/site";
 import { Button } from "@/components/ui/button";
 import { SectionIntro } from "@/components/section-intro";
+import { WhatsAppIcon } from "@/components/whatsapp-icon";
 
 export function CustomGoods({
   intro = true,
@@ -17,7 +18,7 @@ export function CustomGoods({
     <section id="goods" className={intro ? "border-t border-ink/15 bg-paper-2 py-20 md:py-28" : "bg-paper-2 pb-20 md:pb-28"}>
       <div className="wrap">
         {intro ? (
-          <SectionIntro index="04" label="Custom goods" title="Your idea, made solid.">
+          <SectionIntro index="07" label="Custom goods" title="Your idea, made solid.">
             A sketch, a logo, or a sentence is enough to start. A few of the
             pieces are below. The full set — mugs, signs, flags, shirts, cards,
             and the thing that does not exist yet — is on the goods page.
@@ -65,6 +66,7 @@ export function CustomGoods({
                 target="_blank"
                 rel="noopener noreferrer"
               >
+                <WhatsAppIcon />
                 Send the idea
               </a>
             </Button>

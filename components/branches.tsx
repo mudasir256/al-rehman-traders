@@ -14,7 +14,7 @@ export function Branches({
       <div className="wrap">
         {intro ? (
           <SectionIntro
-            index={sequenced ? "05" : ""}
+            index={sequenced ? "09" : ""}
             label="Branches"
             title="Find the desk."
           >
@@ -25,7 +25,7 @@ export function Branches({
         <div className="relative mb-8 aspect-[16/7] overflow-hidden rounded-lg">
           <Image
             src="/photos/flags.jpg"
-            alt="Feather flags outside a small shop"
+            alt="Tall printed flags on poles against the sky"
             fill
             sizes="(min-width: 768px) 76rem, 100vw"
             className="object-cover"
@@ -37,7 +37,7 @@ export function Branches({
               key={branch.index}
               className={`p-7 md:p-10 lg:p-12 ${index === 0 ? "border-b border-ink/15 md:border-b-0 md:border-r" : ""}`}
             >
-              <p className="font-mono text-[11px] uppercase tracking-[0.18em] text-clay-deep">
+              <p className="font-mono text-xs uppercase tracking-[0.18em] text-clay-deep">
                 {branch.index} — {branch.name}
               </p>
               <h3 className="mt-4 font-sans text-4xl tracking-tight md:text-5xl">{branch.area}</h3>
@@ -52,7 +52,7 @@ export function Branches({
                 href={branch.map}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="mt-8 inline-flex items-center gap-2 font-mono text-[11px] uppercase tracking-[0.16em] text-espresso"
+                className="mt-6 inline-flex min-h-11 items-center gap-2 font-mono text-xs uppercase tracking-[0.16em] text-espresso"
               >
                 Open the map <span aria-hidden>↗</span>
               </a>

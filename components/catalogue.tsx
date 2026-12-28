@@ -8,7 +8,7 @@ export function Catalogue() {
     <section className="py-20 md:py-28" aria-labelledby="catalogue-title">
       <div className="wrap">
         <div id="catalogue-title">
-          <SectionIntro index="03" label="The work" title="Where it ends up.">
+          <SectionIntro index="04" label="The work" title="Where it ends up.">
             The same workshop, different streets. A fascia, a campaign week, a
             uniform, a box of diaries.
           </SectionIntro>
@@ -35,14 +35,14 @@ export function Catalogue() {
                 />
               </div>
               <div className="p-6 md:p-8">
-                <p className="font-mono text-[10px] uppercase tracking-[0.18em] text-clay-deep">
+                <p className="font-mono text-xs uppercase tracking-[0.18em] text-clay-deep">
                   {item.kicker}
                 </p>
                 <h3 className="mt-3 font-sans text-3xl tracking-tight md:text-4xl">{item.title}</h3>
                 <p className="mt-3 max-w-[40ch] font-serif text-lg leading-relaxed text-ink/80">
                   {item.body}
                 </p>
-                <ul className="mt-6 flex flex-wrap gap-x-4 gap-y-2 font-mono text-[11px] uppercase tracking-[0.14em] text-muted">
+                <ul className="mt-6 flex flex-wrap gap-x-4 gap-y-2 font-mono text-xs uppercase tracking-[0.14em] text-muted">
                   {item.points.map((point) => (
                     <li key={point}>{point}</li>
                   ))}

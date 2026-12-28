@@ -4,15 +4,17 @@ import { cva, type VariantProps } from "class-variance-authority";
 import { cn } from "@/lib/utils";
 
 const buttonVariants = cva(
-  "inline-flex items-center justify-center gap-2 whitespace-nowrap font-sans text-[12px] font-medium uppercase tracking-[0.16em] transition-colors duration-200 disabled:pointer-events-none disabled:opacity-40",
+  "inline-flex cursor-pointer items-center justify-center gap-2 whitespace-nowrap font-sans text-[13px] font-semibold uppercase tracking-[0.08em] transition-colors duration-200 disabled:pointer-events-none disabled:opacity-40",
   {
     variants: {
       variant: {
-        default: "rounded-md bg-espresso text-paper hover:bg-espresso-deep",
-        clay: "rounded-md bg-clay text-paper hover:bg-clay-deep",
+        default: "rounded-sm bg-ink text-paper hover:bg-clay hover:text-ink",
+        clay: "rounded-sm bg-clay text-ink hover:bg-[#dcb862]",
         outline:
-          "rounded-md border border-ink/25 bg-transparent text-ink hover:border-ink hover:bg-ink hover:text-paper",
-        paper: "rounded-md bg-paper text-espresso hover:bg-white",
+          "rounded-sm border border-ink/25 bg-transparent text-ink hover:border-ink hover:bg-ink hover:text-paper",
+        light:
+          "rounded-sm border border-white/35 bg-transparent text-white hover:border-white hover:bg-white hover:text-ink",
+        paper: "rounded-sm bg-paper text-ink hover:bg-white",
         ghost: "text-ink hover:bg-ink/5",
       },
       size: {

@@ -10,6 +10,8 @@ import { nav, phones, whatsappLink } from "@/lib/site";
 import { cn } from "@/lib/utils";
 import { Button } from "@/components/ui/button";
 import { useLenis } from "@/components/smooth-scroll";
+import { QuoteButton } from "@/components/quote";
+import { WhatsAppIcon } from "@/components/whatsapp-icon";
 
 const ease = [0.22, 1, 0.36, 1] as const;
 
@@ -29,7 +31,7 @@ export function SiteHeader() {
   }, [open, lenis]);
 
   return (
-    <header className="sticky top-0 z-40 border-b border-ink/10 bg-paper">
+    <header className="sticky top-0 z-40 border-b border-white/10 bg-espresso/95 text-paper backdrop-blur-md">
       <div className="wrap flex h-16 items-center justify-between gap-4 md:h-[4.5rem]">
         <Link href="/" className="shrink-0" aria-label="Al-Rehman Traders, home">
           <Image
@@ -38,11 +40,11 @@ export function SiteHeader() {
             width={930}
             height={214}
             priority
-            className="h-10 w-auto sm:h-11 md:h-12"
+            className="h-10 w-auto invert sm:h-11 md:h-12"
           />
         </Link>
 
-        <nav className="hidden items-center gap-8 lg:flex" aria-label="Primary">
+        <nav className="hidden items-center gap-5 lg:flex xl:gap-7" aria-label="Primary">
           {nav.map((item) => {
             const active = pathname === item.href || pathname.startsWith(`${item.href}/`);
             return (
@@ -50,8 +52,8 @@ export function SiteHeader() {
                 key={item.href}
                 href={item.href}
                 className={cn(
-                  "font-mono text-[11px] uppercase tracking-[0.18em] text-ink/80 transition-colors hover:text-espresso",
-                  active && "text-espresso underline decoration-clay decoration-2 underline-offset-[6px]",
+                  "font-mono text-[12px] font-medium uppercase tracking-[0.14em] text-paper/75 transition-colors hover:text-clay",
+                  active && "text-clay underline decoration-clay decoration-2 underline-offset-[8px]",
                 )}
               >
                 {item.label}
@@ -60,15 +62,17 @@ export function SiteHeader() {
           })}
         </nav>
 
-        <div className="flex items-center gap-3 sm:gap-4">
+        <div className="flex items-center gap-2 sm:gap-4">
+          <QuoteButton />
           <a
             href={`tel:${phones.desk.tel}`}
-            className="hidden font-mono text-[12px] tracking-wide text-ink xl:inline"
+            className="hidden font-mono text-[13px] font-medium tracking-wide text-paper/85 hover:text-clay xl:inline"
           >
             {phones.desk.display}
           </a>
-          <Button asChild size="sm" variant="clay" className="hidden sm:inline-flex">
+          <Button asChild size="sm" variant="clay" className="hidden xl:inline-flex">
             <a href={whatsappLink()} target="_blank" rel="noopener noreferrer">
+              <WhatsAppIcon />
               WhatsApp
             </a>
           </Button>
@@ -79,8 +83,8 @@ export function SiteHeader() {
               className="flex h-11 w-11 items-center justify-center lg:hidden"
             >
               <span className="flex w-[1.35rem] flex-col items-end gap-[5px]" aria-hidden>
-                <span className="h-px w-full bg-ink" />
-                <span className="h-px w-full bg-ink" />
+                <span className="h-px w-full bg-paper" />
+                <span className="h-px w-full bg-paper" />
                 <span className="h-px w-3 bg-clay" />
               </span>
             </Dialog.Trigger>
@@ -136,7 +140,7 @@ export function SiteHeader() {
                           className="flex items-baseline justify-between border-t border-ink/10 py-3.5"
                         >
                           <span className="font-sans text-[1.65rem] tracking-tight">{item.label}</span>
-                          <span className="font-mono text-[11px] text-clay-deep">0{index + 1}</span>
+                          <span className="font-mono text-xs text-clay-deep">0{index + 1}</span>
                         </Link>
                       </motion.li>
                     ))}
@@ -144,7 +148,7 @@ export function SiteHeader() {
                 </nav>
                 <div className="space-y-4 border-t border-ink/10 px-5 pb-[max(1.25rem,env(safe-area-inset-bottom))] pt-5">
                   <a href={`tel:${phones.desk.tel}`} className="block">
-                    <span className="font-mono text-[10px] uppercase tracking-[0.18em] text-muted">
+                    <span className="font-mono text-xs uppercase tracking-[0.18em] text-muted">
                       {phones.desk.label}
                     </span>
                     <span className="mt-1 block font-sans text-xl tracking-tight">
@@ -152,7 +156,7 @@ export function SiteHeader() {
                     </span>
                   </a>
                   <a href={`tel:${phones.ceo.tel}`} className="block">
-                    <span className="font-mono text-[10px] uppercase tracking-[0.18em] text-muted">
+                    <span className="font-mono text-xs uppercase tracking-[0.18em] text-muted">
                       {phones.ceo.label}
                     </span>
                     <span className="mt-1 block font-sans text-xl tracking-tight">
@@ -161,6 +165,7 @@ export function SiteHeader() {
                   </a>
                   <Button asChild variant="clay" className="w-full">
                     <a href={whatsappLink()} target="_blank" rel="noopener noreferrer">
+                      <WhatsAppIcon />
                       WhatsApp the desk
                     </a>
                   </Button>

@@ -40,7 +40,7 @@ export function ServiceIndex() {
                   >
                     <span
                       className={cn(
-                        "font-mono text-[11px] tracking-widest",
+                        "font-mono text-xs tracking-widest",
                         selected ? "text-clay-deep" : "text-muted",
                       )}
                     >
@@ -72,7 +72,7 @@ export function ServiceIndex() {
                       <p className="font-serif leading-relaxed text-ink/80">{service.summary}</p>
                       <Link
                         href={`/services#${service.id}`}
-                        className="mt-3 inline-block font-mono text-[11px] uppercase tracking-[0.16em] text-espresso"
+                        className="mt-1 inline-flex min-h-11 items-center font-mono text-xs uppercase tracking-[0.16em] text-espresso"
                       >
                         Full note →
                       </Link>
@@ -103,20 +103,20 @@ export function ServiceIndex() {
                   />
                 </div>
                 <div className="p-6 md:p-7">
-                <p className="font-mono text-[11px] uppercase tracking-[0.18em] text-clay-deep">
+                <p className="font-mono text-xs uppercase tracking-[0.18em] text-clay-deep">
                   {current.index} / {String(services.length).padStart(2, "0")}
                 </p>
                 <h3 className="mt-3 font-sans text-4xl tracking-tight">{current.name}</h3>
                 <p className="mt-4 font-serif text-lg leading-relaxed text-ink/80">
                   {current.summary}
                 </p>
-                <p className="mt-8 font-mono text-[10px] uppercase tracking-[0.18em] text-muted">
+                <p className="mt-8 font-mono text-xs uppercase tracking-[0.18em] text-muted">
                   On the bench
                 </p>
                 <p className="mt-2 font-serif leading-relaxed">{current.materials}</p>
                 <Link
                   href={`/services#${current.id}`}
-                  className="mt-8 inline-flex items-center gap-2 font-mono text-[11px] uppercase tracking-[0.16em] text-espresso"
+                  className="mt-6 inline-flex min-h-11 items-center gap-2 font-mono text-xs uppercase tracking-[0.16em] text-espresso"
                 >
                   Full note <span aria-hidden>→</span>
                 </Link>

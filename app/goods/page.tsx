@@ -12,10 +12,10 @@ export default function GoodsPage() {
     <main>
       <header className="bg-paper-2 pb-10 pt-14 md:pb-14 md:pt-20">
         <div className="wrap">
-          <p className="font-mono text-[11px] uppercase tracking-[0.2em] text-muted">
+          <p className="font-mono text-[12px] font-semibold uppercase tracking-[0.18em] text-clay-deep">
             Goods · Lahore
           </p>
-          <h1 className="mt-4 max-w-[12ch] font-sans text-[clamp(3rem,6vw,5.6rem)] font-medium leading-[0.9] tracking-[-0.04em]">
+          <h1 className="mt-4 max-w-[12ch] font-sans text-[clamp(3rem,6vw,5.6rem)] font-semibold leading-[0.95] tracking-[-0.04em]">
             Your idea, made solid.
           </h1>
           <p className="mt-6 max-w-[42ch] font-serif text-xl leading-relaxed text-ink/75">
